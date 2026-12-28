@@ -4,6 +4,6 @@ mount,L-shaped aluminum bracket,3 mm thickness,4,Motor-to-chassis mounting
 wheels,Rubber wheels,85 mm diameter,4,High-grip race/soccer/arena tread
 coupling,Hex hub adapter,6 mm hex coupling,4,M4 screws securing wheel to adapter
 esc,Electrocraze 20A ESC,Brushed/PWM 20A (verify rating),1,Drive channel control
-radio,FlySky FS-i6S,TX/RX system,1,Mixing for drive + auxiliary claw channel
+radio,FlySky FS-i6S,TX/RX system,1,Mixing for drive
 battery,LiPo battery pack,3S (nominal 11.1V),1,Check current draw & connector rating
 attachment,Front metal claw,Modular bolt-on,1,Removed for RoboRace; fitted for RoboSoccer/RoboWar

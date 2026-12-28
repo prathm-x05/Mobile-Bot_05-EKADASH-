@@ -8,7 +8,7 @@
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 <p align="center">
-  <img src="media/hero-bot.jpg" alt="Modular bot overview" width="720"/>
+  <img src="Bot_Overview.jpg" alt="Modular bot overview" width="720"/>
 </p>
 
 ## Modular Modes

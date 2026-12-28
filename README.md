@@ -28,6 +28,5 @@
 See the full breakdown in [`hardware/bom.csv`](hardware/bom.csv).
 
 ## Wiring & Safety Notes
-- Add your exact wiring diagram in `hardware/schematics/`.
 - **Threadlocker & checks:** Use medium threadlocker (where appropriate) on M3/M4 motor and hub screws; verify ESC current headroom during stalled claw/pushing tests.
 - **LiPo safety:** Inspect balance leads, fuse/XT connector integrity, and temperature after RoboWar/RoboSoccer runs.
